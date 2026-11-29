@@ -12,7 +12,7 @@ Placement scores every position on the table with Gaussian kernels that reward f
 \subsubsection{Experimental Validation.}
 We compared the geometric generator and GPD on the real robot, each without fallback to the other; an operator registered every outcome. Seven household objects were tested alone at five table positions up to 61\,cm from the arm base, once per position and method. Five clutter scenes were then rebuilt from reference images, as in SceneReplica~\cite{khargonkar2024scenereplica}, so both methods faced the same layout. Geometric grasps held significantly more often (Table~\ref{tab:manipulation_results}). All 67 held objects were placed correctly on free surface. Low, curved and thin objects remain the main weakness: the banana and the spoon were each held in only one of five trials. Trial data: \href{https://github.com/RoBorregos/home2/tree/main/manipulation/benchmarks/2026-11}{\texttt{home2/manipulation/benchmarks}}.
 
-\begin{table}[h]
+\begin{table}[H]
 \centering
 \caption{Objects held on the real robot. Mean time per held object, failures included, in parentheses.}
 \label{tab:manipulation_results}
@@ -33,8 +33,8 @@ FRIDA's low-cost (\$60 USD), open-source\footnote{\url{https://grabcad.com/libra
 \centering
 \setlength{\tabcolsep}{6pt}
 \begin{tabular}{cc}
-\includegraphics[height=2.7cm]{TDPTemplate-master/images/Gripper_Soft.png} &
-\includegraphics[height=2.7cm]{TDPTemplate-master/images/clutter_scene4.png} \\
+\includegraphics[height=2.2cm]{TDPTemplate-master/images/grippersoft.png}&
+\includegraphics[height=2.2cm]{TDPTemplate-master/images/clutter_scene4.png}\\
 (a) & (b)
 \end{tabular}
 \caption{(a) Gripper grasps from different positions. (b) Clutter scene from the experiment.}
