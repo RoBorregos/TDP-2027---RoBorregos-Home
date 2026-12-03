@@ -17,6 +17,6 @@ Nav2's behavior tree coordinates path planning, goal execution, and recovery
 behaviors. A custom supervisor pauses SLAM and Nav2 when a required sensor stream or transform drops and resumes them once it is restored. 
 \subsubsection{Semantic Navigation.}
 Since detections are only used within 2\,m of the arm-mounted camera, rooms are inspected by stopping in front of each piece of furniture rather than at their center. Annotated furniture poses are checked against the costmap, relocated if
-blocked, and ordered per room with a nearest-neighbor and
+blocked, and ordered per room with a nearest-neighbor heuristic and
 2-opt, visiting the
 least recently inspected surfaces first.
